@@ -4,6 +4,7 @@ import { type AppDispatch } from "../store/store";
 import { login } from "../store/userSlice";
 import { findUser } from "../storage/userStorage";
 import { Link, useNavigate } from "react-router-dom";
+import Button from '@mui/material/Button';
 
 export default function Login() {
   const dispatch = useDispatch<AppDispatch>();
@@ -45,7 +46,7 @@ export default function Login() {
           onChange={e => setPassword(e.target.value)}
         />
 
-        <button type="submit">Войти</button>
+        <Button variant="contained" color="primary">Войти</Button>
       </form>
 
       <p style={{ marginTop: 10 }}>

@@ -2,6 +2,7 @@ import { useSelector, useDispatch } from "react-redux";
 import type { RootState, AppDispatch } from "../store/store";
 import { logout } from "../store/userSlice";
 import { useNavigate, Link } from "react-router-dom";
+import Button from '@mui/material/Button';
 
 export default function HomePage() {
   const user = useSelector((state: RootState) => state.user);
@@ -31,13 +32,13 @@ export default function HomePage() {
           <p>Вы не авторизованы.</p>
 
           <Link to="/login">
-            <button>Войти</button>
+            <Button variant="contained" color="primary">Войти</Button>
           </Link>
 
           <br /><br />
 
           <Link to="/register">
-            <button>Создать аккаунт</button>
+            <Button variant="contained" color="primary">Создать аккаунт</Button>
           </Link>
         </>
       )}
